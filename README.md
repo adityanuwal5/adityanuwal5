@@ -17,7 +17,7 @@
 - **Freelance Projects & Internships** 🔹 MERN Stack / Web Development
 
 ### 📫 Contact Me
-- Email: **[your.email@gmail.com](mailto:your.email@gmail.com)**
+- Email: **[adityanuwal.5@gmail.com](mailto:adityanuwal.5@gmail.com)**
 - Portfolio: **[your-portfolio.vercel.app](https://your-portfolio.vercel.app)**
 
 ---
